@@ -1,0 +1,85 @@
+{
+  "post": [
+    {
+      "all": [
+        {
+          "post_image": "https://media.oceanofpdf.com/2024/05/PDF-EPUB-Hart-by-Reino-Felipe-Download-75x75.jpg",
+          "post_image_html": "<img src=\"https://media.oceanofpdf.com/2024/05/PDF-EPUB-Hart-by-Reino-Felipe-Download-75x75.jpg\" width=\"50\" height=\"50\"/>",
+          "ID": 3112711,
+          "post_title": "Hart",
+          "post_link": "https://oceanofpdf.com/genres/fiction/pdf-hart-download/",
+          "custom_field_BookTitle": "Hart",
+          "custom_field_Author": "Reino, Felipe"
+        },
+        {
+          "post_image": "https://media.oceanofpdf.com/2024/01/PDF-EPUB-Harm.-by-Steve-Willard-Download-75x75.jpg",
+          "post_image_html": "<img src=\"https://media.oceanofpdf.com/2024/01/PDF-EPUB-Harm.-by-Steve-Willard-Download-75x75.jpg\" width=\"50\" height=\"50\"/>",
+          "ID": 2823013,
+          "post_title": "Harm.",
+          "post_link": "https://oceanofpdf.com/genres/poetry/pdf-harm-download/",
+          "custom_field_BookTitle": "Harm.",
+          "custom_field_Author": "Steve Willard"
+        },
+        {
+          "post_image": "https://media.oceanofpdf.com/2025/08/PDF-EPUB-Harleen-by-Stjepan-Sejic-Download-75x75.jpg",
+          "post_image_html": "<img src=\"https://media.oceanofpdf.com/2025/08/PDF-EPUB-Harleen-by-Stjepan-Sejic-Download-75x75.jpg\" width=\"50\" height=\"50\"/>",
+          "ID": 4426871,
+          "post_title": "Harleen",
+          "post_link": "https://oceanofpdf.com/genres/graphic-novels/pdf-harleen-download/",
+          "custom_field_BookTitle": "Harleen",
+          "custom_field_Author": "Stjepan Sejic"
+        },
+        {
+          "post_image": "https://media.oceanofpdf.com/2023/11/PDF-EPUB-Harmless-by-Julienne-van-Loon-Download-75x75.jpg",
+          "post_image_html": "<img src=\"https://media.oceanofpdf.com/2023/11/PDF-EPUB-Harmless-by-Julienne-van-Loon-Download-75x75.jpg\" width=\"50\" height=\"50\"/>",
+          "ID": 2465449,
+          "post_title": "Harmless",
+          "post_link": "https://oceanofpdf.com/genres/novella/pdf-harmless-download/",
+          "custom_field_BookTitle": "Harmless",
+          "custom_field_Author": "Julienne van Loon"
+        },
+        {
+          "post_image": "https://media.oceanofpdf.com/2023/10/PDF-EPUB-Tom-Harris-by-Stefan-Themerson-Download-75x75.jpg",
+          "post_image_html": "<img src=\"https://media.oceanofpdf.com/2023/10/PDF-EPUB-Tom-Harris-by-Stefan-Themerson-Download-75x75.jpg\" width=\"50\" height=\"50\"/>",
+          "ID": 2111327,
+          "post_title": "Tom Harris",
+          "post_link": "https://oceanofpdf.com/genres/magazines-newspapers/pdf-tom-harris-download/",
+          "custom_field_BookTitle": "Tom Harris",
+          "custom_field_Author": "Stefan Themerson"
+        }
+      ],
+      "template": "<a href=\"{post_link}\">{post_image_html}<span class=\"sf_text\">{custom_field_BookTitle}</span><span class=\"sf_text_author\">By {custom_field_Author}</span></a>",
+      "title": "Books",
+      "class_name": "sf_item"
+    }
+  ],
+  "category": [
+    {
+      "all": [
+        {
+          "category_link": "https://oceanofpdf.com/category/authors/c-s-harris/",
+          "name": "C.S. Harris"
+        },
+        {
+          "category_link": "https://oceanofpdf.com/category/authors/cathy-sharp/",
+          "name": "Cathy Sharp"
+        },
+        {
+          "category_link": "https://oceanofpdf.com/category/authors/charles-allen/",
+          "name": "Charles Allen"
+        },
+        {
+          "category_link": "https://oceanofpdf.com/category/authors/charles-dickens/",
+          "name": "Charles Dickens"
+        },
+        {
+          "category_link": "https://oceanofpdf.com/category/authors/charles-frazier/",
+          "name": "Charles Frazier"
+        }
+      ],
+      "template": "<a href=\"{category_link}\">{name}</a>",
+      "title": "Authors",
+      "class_name": "sf_category"
+    }
+  ]
+}
